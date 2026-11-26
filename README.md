@@ -1,5 +1,7 @@
 # Interactive Feedback MCP
 
+[![Protodex Verified](https://img.shields.io/badge/Protodex-Verified_MCP-2DD9E0?style=flat-square&logo=github)](https://protodex.io/servers/noopstudios-interactive-feedback-mcp.html)
+
 Developed by Fábio Ferreira ([@fabiomlferreira](https://x.com/fabiomlferreira)).
 Check out [dotcursorrules.com](https://dotcursorrules.com/) for more AI development enhancements.
 
